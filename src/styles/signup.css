@@ -1,0 +1,37 @@
+/* src/styles/signup.css */
+
+.signup-page {
+    background: linear-gradient(180deg, #67e8f9 0%, #a7f3d0 45%, #e9f0ff 100%);
+    padding: 2rem 1rem;
+  }
+  
+  .signup-card {
+    border-radius: 1.25rem;
+    overflow: hidden;
+    background: rgba(255,255,255,0.98);
+  }
+  
+  /* wave top-right decoration */
+  .wave-top {
+    width: 220px;
+    height: 220px;
+    top: -40px;
+    right: -40px;
+    opacity: 0.12;
+    pointer-events: none;
+  }
+  
+  /* big submit button gradient */
+  .signup-btn {
+    background: linear-gradient(90deg,#06b6d4,#0ea5a1);
+    color: #fff;
+    border: none;
+    box-shadow: 0 12px 30px rgba(2,6,23,0.08);
+  }
+  
+  /* phone / small screen tweaks */
+  @media (max-width: 576px) {
+    .wave-top { display: none; }
+    .signup-card { border-radius: 1rem; }
+  }
+  

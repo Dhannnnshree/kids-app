@@ -1,0 +1,222 @@
+/* src/styles.css - consolidated, with Parent/Entertainment helpers */
+
+/* page background */
+.site-bg {
+    background: linear-gradient(135deg, #fff1f6 0%, #f5f3ff 50%, #eef4ff 100%);
+    min-height: 100vh;
+  }
+  
+  /* header */
+  .header-gradient {
+    background: linear-gradient(90deg, #10b981 0%, #06b6d4 100%);
+  }
+  
+  /* top-left logo pill */
+  .logo-pill {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .text-purple { color: #7c3aed; }
+  
+  /* welcome / hero cards */
+  .welcome-card {
+    background: linear-gradient(90deg, #f3e8ff, #fff0f6);
+  }
+  .big-sparkle {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+    color: white;
+    box-shadow: 0 8px 24px rgba(99,102,241,0.16);
+  }
+  
+  /* small pill tags */
+  .pill {
+    display: inline-flex;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.85);
+    font-size: 0.85rem;
+    color: #222;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  }
+  
+  /* white avatar/icon container used in many cards */
+  .avatar-white,
+  .white-icon,
+  .white-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  }
+  .avatar-white {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+  }
+  .white-icon,
+  .white-circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+  }
+  
+  /* category / page gradients */
+  .category-edu { background: linear-gradient(135deg,#10b981,#06b6d4); color: white; }
+  .category-ent { background: linear-gradient(135deg,#f472b6,#ef4444); color: white; }
+  .category-mental { background: linear-gradient(135deg,#6366f1,#7c3aed); color: white; }
+  
+  .edu-card { border-radius: 12px; background: linear-gradient(90deg,#10b981,#06b6d4); color: white; }
+  .edu-gradient { background: linear-gradient(135deg,#10b981,#06b6d4); }
+  .quiz-gradient { background: linear-gradient(135deg,#fb923c,#f59e0b); }
+  .activity-gradient { background: linear-gradient(135deg,#f472b6,#fb7185); }
+  
+  /* Parent/Entertainment additional gradients (helpers) */
+  .bg-pink-gradient   { background: linear-gradient(135deg,#f472b6,#ef4444); }
+  .bg-yellow-gradient { background: linear-gradient(135deg,#f59e0b,#fb923c); }
+  .bg-green-gradient  { background: linear-gradient(135deg,#10b981,#06b6d4); }
+  .bg-teal-gradient   { background: linear-gradient(135deg,#10b981,#06b6d4); }
+  
+  /* hover / small interactions */
+  .hover-zoom {
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .hover-zoom:hover {
+    transform: scale(1.02);
+    box-shadow: 0 18px 40px rgba(15,23,42,0.12) !important;
+  }
+  
+  .group-hover-scale {
+    transition: transform .18s ease;
+  }
+  .group-hover-scale:hover {
+    transform: scale(1.06);
+  }
+  
+  /* header button styles */
+  .btn-trans {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.12);
+    color: white;
+  }
+  .btn-white { background: white; border: none; color: #06b6d4; }
+  
+  /* small stat cards */
+  .small-stat .card-body { padding: 1rem; }
+  .small-icon { font-size: 1.25rem; }
+  
+  /* card global tweak */
+  .card { border-radius: 12px; }
+  
+  /* helper positioning */
+  .top-3 { top: 0.75rem !important; }
+  .end-3 { right: 0.75rem !important; }
+  
+  /* icon accent colors */
+  .text-success { color: #10b981 !important; }
+  .text-orange  { color: #fb923c !important; }
+  .text-pink    { color: #ec4899 !important; }
+  .text-blue    { color: #2563eb !important; }
+  .text-indigo  { color: #4f46e5 !important; }
+  
+  /* responsive tweaks */
+  @media (max-width: 767px) {
+    .logo-pill { width: 44px; height: 44px; }
+    .avatar-white { width: 64px; height: 64px; }
+  }
+  
+  /* util */
+  .min-w-200 { min-width: 200px; }
+  .text-white-50 { color: rgba(255,255,255,0.8); }
+  
+  /* ============================================================= */
+  /* ========= ADDED: AGE-FILTER HOVER FIX (for 3-5, 7-9, 10-12) ======== */
+  /* ============================================================= */
+  
+  .age-filter .btn {
+    background-color: transparent !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255,255,255,0.18);
+    transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+    display: flex;
+    align-items: center;
+  }
+  
+  /* hover/focus */
+  .age-filter .btn.btn-outline-light:hover,
+  .age-filter .btn.btn-outline-light:focus {
+    background-color: rgba(255,255,255,0.10) !important;
+    border-color: rgba(255,255,255,0.30) !important;
+    transform: translateY(-1px);
+  }
+  
+  /* selected button */
+  .age-filter .btn.btn-light,
+  .age-filter .btn[aria-pressed="true"] {
+    background-color: rgba(255,255,255,0.20) !important;
+    color: #ec4899 !important;
+    border-color: rgba(255,255,255,0.45) !important;
+    font-weight: 600;
+  }
+  
+  /* smooth focus outline */
+  .age-filter .btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.10) inset;
+  }
+  
+  /* small screens */
+  @media (max-width: 576px) {
+    .age-filter .btn { padding: 8px 12px; }
+    .white-icon { width: 52px; height: 52px; }
+  }
+  
+  /* Age nav button look */
+.age-filter { display: inline-flex; gap: 8px; }
+
+.age-btn {
+  padding: 0.5rem 0.9rem;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: transparent;
+  color: rgba(255,255,255,0.92);
+  transition: transform .12s ease, background .12s ease, box-shadow .12s ease;
+  font-weight: 600;
+}
+
+.age-btn.inactive {
+  background: rgba(255,255,255,0.04);
+  color: rgba(255,255,255,0.85);
+  border-color: rgba(255,255,255,0.08);
+}
+
+.age-btn.active {
+  background: rgba(255,255,255,0.18);
+  color: #055e63;
+  border-color: rgba(255,255,255,0.36);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.age-btn:hover {
+  transform: translateY(-2px);
+  background: rgba(255,255,255,0.09);
+  color: rgba(255,255,255,0.98);
+}
+
+.age-btn .bi { font-size: 1rem; }
+
+@media (max-width: 576px) {
+  .age-btn { padding: 0.4rem 0.6rem; font-size: 0.95rem; }
+}
